@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFlix</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<!-- Movie Popup -->
+
+<div id="popup" class="popup">
+
+<div class="popup-box">
+
+<span id="closePopup">&times;</span>
+
+<img id="popupImage">
+
+<h2 id="popupTitle"></h2>
+
+<p id="popupDesc">
+Watch this amazing movie in HD quality.
+</p>
+
+<a id="popupTrailer" target="_blank">
+<button>▶ Watch Trailer</button>
+</a>
+
+</div>
+
+</div>
+
+<body>
+
+<!-- Navbar -->
+
+<header class="navbar">
+
+<div class="logo">
+MovieFlix
+</div>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#">Movies</a>
+<a href="#">TV Shows</a>
+<a href="#">Trending</a>
+<a href="#">My List</a>
+
+</nav>
+
+<div class="search">
+
+<input type="text" id="search" placeholder="Search Movie...">
+
+</div>
+
+</header>
+
+<!-- Hero Banner -->
+
+<section class="hero">
+
+<div class="overlay">
+
+<div class="hero-content">
+
+<h1>AVENGERS ENDGAME</h1>
+
+<p>
+After the devastating events of Infinity War,
+the Avengers assemble one last time to save humanity.
+</p>
+
+<div class="buttons">
+
+<button class="play">
+▶ Play
+</button>
+
+<button class="info">
+More Info
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Trending -->
+
+<section class="section">
+
+<h2>Trending Now</h2>
+
+<div class="movie-container" id="movieContainer">
+
+<!-- Movies JS se aayengi -->
+
+</div>
+
+</section>
+
+<!-- Action -->
+
+<section class="section">
+
+<h2>Action Movies</h2>
+
+<div class="movie-container" id="actionMovies">
+
+</div>
+
+</section>
+
+<!-- Comedy -->
+
+<section class="section">
+
+<h2>Comedy Movies</h2>
+
+<div class="movie-container" id="comedyMovies">
+
+</div>
+
+</section>
+
+<!-- Horror -->
+
+<section class="section">
+
+<h2>Horror Movies</h2>
+
+<div class="movie-container" id="horrorMovies">
+
+</div>
+
+</section>
+
+<!-- Sci-Fi -->
+
+<section class="section">
+
+<h2>Sci-Fi Movies</h2>
+
+<div class="movie-container" id="scifiMovies">
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 MovieFlix | All Rights Reserved
+</p>
+
+</footer>
+
+<script src="movies.js"></script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
